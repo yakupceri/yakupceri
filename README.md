@@ -1,96 +1,97 @@
-# Yakup Çeri
+<img src="./assets/banner.svg" alt="Yakup Çeri, AI-Assisted Software Developer" width="100%">
 
-**AI-Assisted Software Developer** | İzmir, Türkiye | Open to roles in İzmir, İstanbul or remote
+<p align="center">
+  <a href="https://www.linkedin.com/in/yakupceri/"><img src="https://img.shields.io/badge/LinkedIn-yakupceri-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://ciftlikcepte.com"><img src="https://img.shields.io/badge/Live-ciftlikcepte.com-0F766E?style=flat-square" alt="ciftlikcepte.com"></a>
+  <a href="https://chromewebstore.google.com/detail/glhogfbfbjifiihgffjpjgijkjplebkl"><img src="https://img.shields.io/badge/Chrome_Web_Store-CineVocab-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="CineVocab on the Chrome Web Store"></a>
+</p>
 
-I build live products with Claude Code. Claude Code writes the code; I design the product, split the work across custom sub-agents and skills, have the output checked by tests and reviewer agents, and ship it. I find and fix problems through agents and skills built for the job rather than by reading the code line by line, and go into the code when needed. My foundation is Java/Spring Boot and SQL projects I wrote by hand. My products run on Python, FastAPI, PostgreSQL and the Claude API.
+I build live products with **Claude Code**. Claude Code writes the code; I design the product, split the work across custom sub-agents and skills, have the result checked by tests and reviewer agents, and ship it. When something breaks, I find and fix it through agents built for the job. My foundation is Java/Spring Boot and SQL projects I wrote by hand.
 
-Türkçe özet için [aşağıya bak](#türkçe-özet).
+**Open to roles in İzmir, İstanbul or remote.** · [Türkçe özet ↓](#türkçe-özet)
 
-## What I am working on
+## 🚀 What I have shipped
 
-### Çiftlik Cepte
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ciftlikcepte.com"><img src="./assets/ciftlik-cepte.jpg" alt="Çiftlik Cepte: the landing page with the phone panel and the AI assistant (demo data)" width="100%"></a>
+      <h3>Çiftlik Cepte</h3>
+      <p>A phone-first management system for dairy farms. <b>Live, with 8 active users.</b></p>
+      <ul>
+        <li>Herd, milk, pregnancy, feed and ration, expense and revenue in one panel</li>
+        <li>Claude API chat assistant: turns a farmer's sentence into records, writes nothing without approval, sends no financial data to the model</li>
+        <li>Multi-farm setup with data isolation, roles, PDF reports, push notifications and daily backups</li>
+        <li>14 custom sub-agents, 13 skills, 2,000+ test cases</li>
+      </ul>
+      <p><a href="https://ciftlikcepte.com">ciftlikcepte.com</a> · private code, product only</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/yakupceri/cinevocab-app"><img src="./assets/cinevocab.png" alt="CineVocab: word-by-word subtitle translation" width="100%"></a>
+      <h3>CineVocab</h3>
+      <p>Learn a language from the shows you already watch. <b>Live on the Chrome Web Store.</b></p>
+      <ul>
+        <li>Translates Prime Video, YouTube and Udemy subtitles word by word</li>
+        <li>Saved words become quizzes and live duels over WebSocket</li>
+        <li>FastAPI + PostgreSQL backend: 32 tables, 135 endpoints</li>
+        <li>6-language interface, admin panel, 12 custom sub-agents</li>
+      </ul>
+      <p><a href="https://github.com/yakupceri/cinevocab-app">Code</a> · <a href="https://cinevocab.up.railway.app">Web app</a> · <a href="https://chromewebstore.google.com/detail/glhogfbfbjifiihgffjpjgijkjplebkl">Chrome Web Store</a></p>
+    </td>
+  </tr>
+</table>
 
-A phone-first management system for dairy farms. Live at [ciftlikcepte.com](https://ciftlikcepte.com). Built with Claude Code since November 2026, with 8 active users.
+## 🤖 How I build with AI
 
-- One panel for herd, milk, pregnancy, calf, feed and ration, expense and revenue tracking.
-- A chat assistant on the Claude API turns a farmer's sentence into a record. It writes nothing without the user's approval, and no financial data is sent to the model.
-- Made for several farms: data kept apart between farms, roles (manager, vet), PDF reports, web push notifications and daily backups.
-- Developed with 14 custom sub-agents and 13 project-specific skills, including separate reviewer agents for security, database changes, calculation accuracy, accessibility and pre-release checks.
-- Quality is kept with more than 2,000 automated test cases, static analysis and security scans (ruff, bandit, pip-audit); the calculation code is also tested with mutation testing.
+```mermaid
+flowchart LR
+    A["💡 Idea"] --> B["📐 Design<br/>rules in CLAUDE.md"]
+    B --> C["🧩 Split<br/>sub-agents + skills"]
+    C --> D["⚙️ Claude Code<br/>writes the code"]
+    D --> E["🔍 Verify<br/>tests + reviewer agents"]
+    E -->|issue found| C
+    E --> F["🚀 Ship<br/>Railway · Cloudflare · Chrome Web Store"]
+```
 
-The code is in a private repository, so this section describes the product, not its source.
+- **Design:** I decide what the product does and write the project rules every agent follows.
+- **Split:** each job gets its own agent: design, security review, database changes, calculation checks, release checks.
+- **Verify:** automated tests, static analysis, security scans and reviewer agents check the work before it goes out.
+- **Ship:** I release and keep the product live.
 
-## How I work with AI
+## 🛠️ Hand-written foundation
 
-Claude Code writes the code. The rest is my job:
+**[Computer Sales System](https://github.com/yakupceri/computer-sales-system-spring-boot)**: a Spring Boot REST API I wrote myself. One endpoint filters, pages and sorts across 10 resources with JPA Specification; orders run in one transaction with row locks. 28 JUnit/MockMvc tests (added with help from Claude Code) run on GitHub Actions.
 
-1. **Design.** I decide what the product does and set the project rules (CLAUDE.md) that every agent follows.
-2. **Split.** I break the work across custom sub-agents and skills: design, review, store copy, competitor analysis, release checks.
-3. **Verify.** Tests, static analysis, security scans and reviewer agents check the work before it goes out.
-4. **Ship.** I release the product and keep it live: Railway, Cloudflare Workers, the Chrome Web Store.
+**[Computer Store](https://github.com/yakupceri/computer-store-sqlserver-db)**: a SQL Server sales database in 3NF with constraints, transactions, triggers, functions and reporting views.
 
-## Other work
+## 🧰 Tech
 
-### CineVocab
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,java,spring,mysql,js,html,css,githubactions,git,cloudflare&theme=dark" alt="Python, FastAPI, PostgreSQL, Java, Spring, MySQL, JavaScript, HTML, CSS, GitHub Actions, Git, Cloudflare">
+</p>
 
-<a href="https://github.com/yakupceri/cinevocab-app"><img src="https://raw.githubusercontent.com/yakupceri/cinevocab-app/main/docs/store/promo-small-440x280.png" align="right" width="260" alt="CineVocab"></a>
+**AI tools:** Claude Code (sub-agents, skills, hooks, CLAUDE.md) · Claude API (tool use) · **Also:** SQLAlchemy, Hibernate/JPA, WebSocket, SQL Server, Chrome Extension (MV3), pytest, JUnit, Railway
 
-A Chrome extension and web app that translates Prime Video, YouTube and Udemy subtitles word by word, saves the words to your account and turns them into quizzes and live duels. Built with Claude Code.
+## 📍 Background
 
-- Live on the [Chrome Web Store](https://chromewebstore.google.com/detail/glhogfbfbjifiihgffjpjgijkjplebkl). The web app runs on [Railway](https://cinevocab.up.railway.app).
-- FastAPI and PostgreSQL backend: 32 tables, 135 HTTP endpoints, accounts, sessions and hashed passwords.
-- Real-time duel rooms over WebSocket with live scoring and a leaderboard. Subtitle language detection and a foreign-word filter in the Manifest V3 extension.
-- 6-language interface and an admin panel.
-- 12 custom sub-agents for design, review, store copy, competitor analysis and release checks.
-
-[Source code](https://github.com/yakupceri/cinevocab-app)
-<br clear="right"/>
-
-### Computer Sales System
-
-A Spring Boot REST API for a computer store. [Source code](https://github.com/yakupceri/computer-sales-system-spring-boot)
-
-- MySQL model with 10 tables. One endpoint filters, pages and sorts across 10 resources with JPA Specification.
-- Orders run in one transaction and deduct stock under row locks. Swagger/OpenAPI documentation.
-- I wrote the API code myself; the 28 JUnit/MockMvc tests were added with help from Claude Code and run on every push with GitHub Actions.
-
-### Computer Store database
-
-A sales database on SQL Server in third normal form, with key and CHECK constraints, transactions, triggers, functions and reporting views. [Source code](https://github.com/yakupceri/computer-store-sqlserver-db)
-
-## Skills
-
-- **AI-assisted development:** Claude Code, custom sub-agents, skills, hooks, project rules with CLAUDE.md, Claude API (tool use), prompt writing
-- **Backend:** Python, FastAPI, SQLAlchemy, Java, Spring Boot, Hibernate/JPA, REST API, WebSocket
-- **Databases:** PostgreSQL, MySQL, SQL Server, SQLite
-- **Web:** JavaScript, HTML/CSS, Jinja, Chrome Extension (Manifest V3)
-- **Quality and delivery:** pytest, JUnit, MockMvc, mutation testing, ruff, bandit, pip-audit, GitHub Actions, Git/GitHub, Railway, Cloudflare Workers, Postman
-
-## Background
-
-- **Çiftlik Cepte**, Founder and Product Developer, Nov 2026 to present.
-- **Onur Enerji**, Backend Developer (Intern), Jul to Aug 2025. Database operations with Spring Boot and Hibernate (JPA), a dynamic filtering layer that builds SQL queries from user criteria, a layered architecture.
-- **Eldor Corporation**, IT Staff (Intern), Jan to Feb 2025. SQL queries, data validation support, basic network device setup and hardware fault diagnosis.
-- **İzmir University of Economics**, Computer Programming (Associate Degree), 2023 to 2025.
-- Gameathon 4.0, İzmir University of Economics Vocational School, Mentoring (2024). Introduction to Cybersecurity, Cisco (2023).
-
-## Contact
-
-- LinkedIn: [linkedin.com/in/yakupceri](https://www.linkedin.com/in/yakupceri/)
-- Product: [ciftlikcepte.com](https://ciftlikcepte.com)
+| | | |
+|---|---|---|
+| **Çiftlik Cepte** | Founder and Product Developer | Nov 2026 – now |
+| **Onur Enerji** | Backend Developer (Intern) · Spring Boot, JPA Specification | Jul – Aug 2025 |
+| **Eldor Corporation** | IT Staff (Intern) · SQL, network devices | Jan – Feb 2025 |
+| **İzmir University of Economics** | Computer Programming (Associate Degree) | 2023 – 2025 |
 
 ---
 
-## Türkçe özet
+<details>
+<summary><b>🇹🇷 Türkçe özet</b></summary>
 
-**Yapay Zekâ Destekli Yazılım Geliştirici** | İzmir | İzmir, İstanbul ya da uzaktan çalışmaya açığım.
+<h3 id="türkçe-özet">Yapay Zekâ Destekli Yazılım Geliştirici</h3>
 
-Claude Code ile canlıya çıkmış ürünler geliştiriyorum. Kodu Claude Code yazıyor; ürünü ben tasarlıyor, işi özel alt ajanlara ve skill'lere bölüyor, çıktıyı test ve denetçi ajanlarla doğrulatıp yayına alıyorum. Sorunları kodu satır satır okuyarak değil, o iş için kurduğum ajan ve skill'lerle buldurup çözdürüyorum; gerekirse koda iniyorum. Temelim elle yazdığım Java/Spring Boot ve SQL projeleri. Ürünlerimde Python, FastAPI, PostgreSQL ve Claude API kullanıyorum.
+Claude Code ile canlıya çıkmış ürünler geliştiriyorum. Kodu Claude Code yazıyor; ürünü ben tasarlıyor, işi özel alt ajanlara ve skill'lere bölüyor, sonucu testlerle ve denetçi ajanlarla doğrulatıp yayına alıyorum. Sorunları da o iş için kurduğum ajanlarla buldurup çözdürüyorum. Temelim elle yazdığım Java/Spring Boot ve SQL projeleri. İzmir, İstanbul ya da uzaktan çalışmaya açığım.
 
-- **Çiftlik Cepte** ([ciftlikcepte.com](https://ciftlikcepte.com)): süt çiftlikleri için telefondan kullanılan yönetim sistemi, 8 aktif kullanıcısı var. Sürü, süt, gebelik, buzağı, yem ve rasyon, gider ve ciro takibi tek panelde. Claude API ile çalışan sohbet asistanı çiftçinin cümlesini kayda çevirir, kullanıcı onaylamadan hiçbir şey yazmaz. 14 özel alt ajan, projeye özel 13 skill, 2.000'i aşkın otomatik test durumu. Kodu gizli depoda olduğu için burada yalnız ürünü anlatıyorum.
-- **CineVocab** ([kod](https://github.com/yakupceri/cinevocab-app)): Prime Video, YouTube ve Udemy altyazılarını kelime kelime çeviren Chrome eklentisi ve web uygulaması. Chrome Web Store'da yayında. 32 tablo, 135 HTTP uç noktası, WebSocket ile canlı düello odaları. Claude Code ile geliştirildi.
-- **Computer Sales System** ([kod](https://github.com/yakupceri/computer-sales-system-spring-boot)): Spring Boot REST API, kodunu kendim yazdım. JPA Specification ile dinamik filtreleme, satır kilidiyle stok düşen sipariş akışı, GitHub Actions'ta 28 JUnit/MockMvc testi.
+- **Çiftlik Cepte** ([ciftlikcepte.com](https://ciftlikcepte.com)): süt çiftlikleri için telefondan kullanılan yönetim sistemi, 8 aktif kullanıcısı var. Claude API ile çalışan sohbet asistanı, 14 özel alt ajan, 13 skill, 2.000'i aşkın test durumu.
+- **CineVocab** ([kod](https://github.com/yakupceri/cinevocab-app)): altyazıları kelime kelime çeviren Chrome eklentisi ve web uygulaması; Chrome Web Store'da yayında.
+- **Computer Sales System** ([kod](https://github.com/yakupceri/computer-sales-system-spring-boot)): kendi yazdığım Spring Boot REST API.
 
-Eğitim: İzmir Ekonomi Üniversitesi, Bilgisayar Programcılığı (Önlisans), 2023 - 2025. Staj: Onur Enerji (Backend, 2025), Eldor Corporation (BT, 2025).
-
-İletişim: [LinkedIn](https://www.linkedin.com/in/yakupceri/)
+</details>

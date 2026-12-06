@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Yakup Çeri, AI-Assisted Software Developer">
+  <defs>
+    <linearGradient id="zemin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1A17"/>
+      <stop offset="0.55" stop-color="#0E2E28"/>
+      <stop offset="1" stop-color="#0F4A40"/>
+    </linearGradient>
+    <radialGradient id="isik" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="nokta" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#5EEAD4" fill-opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#zemin)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#nokta)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#isik)"/>
+
+  <!-- sağdaki ajan ağı -->
+  <g stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M930 150 L1010 95 M930 150 L1010 205 M930 150 L1060 150 M1010 95 L1100 70 M1010 205 L1100 230 M1060 150 L1130 150 M1010 95 L1060 150 M1010 205 L1060 150"/>
+  </g>
+  <g fill="#0F4A40" stroke="#5EEAD4" stroke-width="2">
+    <circle cx="930" cy="150" r="16" fill="#14B8A6" stroke="#99F6E4"/>
+    <circle cx="1010" cy="95" r="9"/>
+    <circle cx="1010" cy="205" r="9"/>
+    <circle cx="1060" cy="150" r="9"/>
+    <circle cx="1100" cy="70" r="6"/>
+    <circle cx="1100" cy="230" r="6"/>
+    <circle cx="1130" cy="150" r="6"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="64" y="118" font-size="58" font-weight="700" fill="#F0FDFA">Yakup Çeri</text>
+    <text x="66" y="162" font-size="26" font-weight="600" fill="#5EEAD4">AI-Assisted Software Developer</text>
+    <text x="66" y="198" font-size="17" fill="#A7C4BE">I design products, split the work across Claude Code agents, verify and ship.</text>
+
+    <g font-size="14" font-weight="600" fill="#CCFBF1">
+      <rect x="64" y="222" width="118" height="30" rx="15" fill="#14B8A6" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.5"/>
+      <text x="123" y="242" text-anchor="middle">Claude Code</text>
+      <rect x="192" y="222" width="86" height="30" rx="15" fill="#14B8A6" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.5"/>
+      <text x="235" y="242" text-anchor="middle">Python</text>
+      <rect x="288" y="222" width="92" height="30" rx="15" fill="#14B8A6" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.5"/>
+      <text x="334" y="242" text-anchor="middle">FastAPI</text>
+      <rect x="390" y="222" width="116" height="30" rx="15" fill="#14B8A6" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.5"/>
+      <text x="448" y="242" text-anchor="middle">PostgreSQL</text>
+      <rect x="516" y="222" width="122" height="30" rx="15" fill="#14B8A6" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.5"/>
+      <text x="577" y="242" text-anchor="middle">Spring Boot</text>
+    </g>
+    <text x="1134" y="278" font-size="13" text-anchor="end" fill="#7FA59D">İzmir · İstanbul · Remote</text>
+  </g>
+</svg>
