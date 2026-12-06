@@ -8,7 +8,7 @@
       <path d="M0 0 L10 5 L0 10 z" fill="#2DD4BF"/>
     </marker>
   </defs>
-  <rect width="1200" height="230" rx="18" fill="url(#z)"/>
+  <rect y="20" width="1200" height="210" rx="18" fill="url(#z)"/>
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
     <!-- kutular: x merkezleri 110, 300, 490, 680, 870, 1070 -->
     <g fill="#12302A" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.5">
