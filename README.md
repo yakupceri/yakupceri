@@ -1,123 +1,96 @@
-# Hi, I'm Yakup Çeri 👋
+# Yakup Çeri
 
-[🇹🇷 Türkçe](./README.tr.md) · 🇬🇧 English
+**AI-Assisted Software Developer** | İzmir, Türkiye | Open to roles in İzmir, İstanbul or remote
 
-🟢 **Open to junior backend roles** · On-site, hybrid or remote · Java / Spring Boot · Python / FastAPI
+I build live products with Claude Code. Claude Code writes the code; I design the product, split the work across custom sub-agents and skills, have the output checked by tests and reviewer agents, and ship it. I find and fix problems through agents and skills built for the job rather than by reading the code line by line, and go into the code when needed. My foundation is Java/Spring Boot and SQL projects I wrote by hand. My products run on Python, FastAPI, PostgreSQL and the Claude API.
 
-Computer Programming graduate of İzmir University of Economics. I build RESTful backend services in the Java, Spring Boot, Hibernate and SQL ecosystem, with a layered architecture, dynamic filtering and solid relational data models. I also build full products with Python, FastAPI and PostgreSQL.
+Türkçe özet için [aşağıya bak](#türkçe-özet).
 
-<p align="left">
-  <a href="./YAKUP_CERI_CV_EN.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/📄_View_my_CV-0A66C2?style=for-the-badge&logoColor=white" alt="Yakup Çeri CV" />
-  </a>
-  <a href="./YAKUP_CERI_CV.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/📄_CV_(Türkçe)-555555?style=for-the-badge&logoColor=white" alt="Yakup Çeri CV (Türkçe)" />
-  </a>
-</p>
+## What I am working on
 
----
+### Çiftlik Cepte
 
-### ⭐ Featured project: CineVocab
+A phone-first management system for dairy farms. Live at [ciftlikcepte.com](https://ciftlikcepte.com). Built with Claude Code since November 2026, with 8 active users.
+
+- One panel for herd, milk, pregnancy, calf, feed and ration, expense and revenue tracking.
+- A chat assistant on the Claude API turns a farmer's sentence into a record. It writes nothing without the user's approval, and no financial data is sent to the model.
+- Made for several farms: data kept apart between farms, roles (manager, vet), PDF reports, web push notifications and daily backups.
+- Developed with 14 custom sub-agents and 13 project-specific skills, including separate reviewer agents for security, database changes, calculation accuracy, accessibility and pre-release checks.
+- Quality is kept with more than 2,000 automated test cases, static analysis and security scans (ruff, bandit, pip-audit); the calculation code is also tested with mutation testing.
+
+The code is in a private repository, so this section describes the product, not its source.
+
+## How I work with AI
+
+Claude Code writes the code. The rest is my job:
+
+1. **Design.** I decide what the product does and set the project rules (CLAUDE.md) that every agent follows.
+2. **Split.** I break the work across custom sub-agents and skills: design, review, store copy, competitor analysis, release checks.
+3. **Verify.** Tests, static analysis, security scans and reviewer agents check the work before it goes out.
+4. **Ship.** I release the product and keep it live: Railway, Cloudflare Workers, the Chrome Web Store.
+
+## Other work
+
+### CineVocab
 
 <a href="https://github.com/yakupceri/cinevocab-app"><img src="https://raw.githubusercontent.com/yakupceri/cinevocab-app/main/docs/store/promo-small-440x280.png" align="right" width="260" alt="CineVocab"></a>
 
-**A Chrome extension plus a web app that translates Prime Video, YouTube and Udemy subtitles word by word.** The words are saved to your account, where you can practise them in quick quizzes or race your friends in live duels.
+A Chrome extension and web app that translates Prime Video, YouTube and Udemy subtitles word by word, saves the words to your account and turns them into quizzes and live duels. Built with Claude Code.
 
-- The extension is on the Chrome Web Store and the site runs on Railway.
-- **Python, FastAPI, PostgreSQL, WebSocket** (real-time duel rooms), Chrome Manifest V3.
-- Accounts, subtitle language detection, a 6-language interface and an admin panel.
+- Live on the [Chrome Web Store](https://chromewebstore.google.com/detail/glhogfbfbjifiihgffjpjgijkjplebkl). The web app runs on [Railway](https://cinevocab.up.railway.app).
+- FastAPI and PostgreSQL backend: 32 tables, 135 HTTP endpoints, accounts, sessions and hashed passwords.
+- Real-time duel rooms over WebSocket with live scoring and a leaderboard. Subtitle language detection and a foreign-word filter in the Manifest V3 extension.
+- 6-language interface and an admin panel.
+- 12 custom sub-agents for design, review, store copy, competitor analysis and release checks.
 
-[🔗 GitHub](https://github.com/yakupceri/cinevocab-app) · [🧩 Chrome Web Store](https://chromewebstore.google.com/detail/glhogfbfbjifiihgffjpjgijkjplebkl) · [🌐 Live site](https://cinevocab.up.railway.app)
+[Source code](https://github.com/yakupceri/cinevocab-app)
 <br clear="right"/>
 
----
+### Computer Sales System
 
-### ⭐ Featured project: Computer Sales System
+A Spring Boot REST API for a computer store. [Source code](https://github.com/yakupceri/computer-sales-system-spring-boot)
 
-<a href="https://github.com/yakupceri/computer-sales-system-spring-boot"><img src="https://raw.githubusercontent.com/yakupceri/computer-sales-system-spring-boot/main/docs/screenshots/magaza-urunler.png" align="right" width="260" alt="Computer Sales System"></a>
+- MySQL model with 10 tables. One endpoint filters, pages and sorts across 10 resources with JPA Specification.
+- Orders run in one transaction and deduct stock under row locks. Swagger/OpenAPI documentation.
+- I wrote the API code myself; the 28 JUnit/MockMvc tests were added with help from Claude Code and run on every push with GitHub Actions.
 
-**A Spring Boot REST API for a computer store, with a storefront and an admin panel on top.**
+### Computer Store database
 
-- **Dynamic filtering:** one endpoint turns a JSON filter into SQL with JPA Specification, across 10 resources.
-- **Safe orders:** stock check, deduction and totals in one transaction, with row locks against overselling.
-- **Tested:** JUnit and MockMvc tests run on every push with GitHub Actions. One-command H2 demo mode.
+A sales database on SQL Server in third normal form, with key and CHECK constraints, transactions, triggers, functions and reporting views. [Source code](https://github.com/yakupceri/computer-store-sqlserver-db)
 
-[🔗 GitHub](https://github.com/yakupceri/computer-sales-system-spring-boot) · [▶️ Run the demo](https://github.com/yakupceri/computer-sales-system-spring-boot#-hızlı-başlangıç)
-<br clear="right"/>
+## Skills
 
----
+- **AI-assisted development:** Claude Code, custom sub-agents, skills, hooks, project rules with CLAUDE.md, Claude API (tool use), prompt writing
+- **Backend:** Python, FastAPI, SQLAlchemy, Java, Spring Boot, Hibernate/JPA, REST API, WebSocket
+- **Databases:** PostgreSQL, MySQL, SQL Server, SQLite
+- **Web:** JavaScript, HTML/CSS, Jinja, Chrome Extension (Manifest V3)
+- **Quality and delivery:** pytest, JUnit, MockMvc, mutation testing, ruff, bandit, pip-audit, GitHub Actions, Git/GitHub, Railway, Cloudflare Workers, Postman
 
-### 🛠️ Skills & technologies
+## Background
 
-**Backend**  
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
+- **Çiftlik Cepte**, Founder and Product Developer, Nov 2026 to present.
+- **Onur Enerji**, Backend Developer (Intern), Jul to Aug 2025. Database operations with Spring Boot and Hibernate (JPA), a dynamic filtering layer that builds SQL queries from user criteria, a layered architecture.
+- **Eldor Corporation**, IT Staff (Intern), Jan to Feb 2025. SQL queries, data validation support, basic network device setup and hardware fault diagnosis.
+- **İzmir University of Economics**, Computer Programming (Associate Degree), 2023 to 2025.
+- Gameathon 4.0, İzmir University of Economics Vocational School, Mentoring (2024). Introduction to Cybersecurity, Cisco (2023).
 
-**Data**  
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/H2-1021FF?style=flat-square" alt="H2" />
+## Contact
 
-**Tools & testing**  
-<img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" /> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway" /> <img src="https://img.shields.io/badge/Chrome_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome MV3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-
-Also: JPA Specification, DTOs, transactions (ACID), normalization (3NF), MockMvc, RESTful API design.
-
----
-
-### 💼 Experience
-
-- **Onur Enerji** — *Backend Developer (Intern)* `(Jul 2025 – Aug 2025)`
-  - Developed database operations with Spring Boot and Hibernate (JPA).
-  - Designed a dynamic filtering layer that builds SQL queries automatically from user criteria (JPA Specification).
-  - Applied a multi-layered architecture of Entity, Controller, Repository, Service, DTO and Specification layers.
-
-- **Eldor Corporation** — *IT Staff (Intern)* `(Jan 2025 – Feb 2025)`
-  - Ran SQL queries and supported data validation processes.
-  - Handled basic network configuration and hardware fault diagnosis and troubleshooting.
+- LinkedIn: [linkedin.com/in/yakupceri](https://www.linkedin.com/in/yakupceri/)
+- Product: [ciftlikcepte.com](https://ciftlikcepte.com)
 
 ---
 
-### 📌 Projects
+## Türkçe özet
 
-- 🎬 **[CineVocab: Chrome extension + web app](https://github.com/yakupceri/cinevocab-app)** (Python / FastAPI)
-  - A Chrome extension (Manifest V3: content script, service worker) that translates Prime Video, YouTube and Udemy subtitles word by word, plus a web app that turns the saved words into practice. Published on the Chrome Web Store.
-  - REST API with FastAPI and PostgreSQL, and an account system (PBKDF2 password hashing, session tokens, rate limiting, password reset with a recovery code).
-  - Real-time multiplayer duel rooms over WebSocket, with scoring and a leaderboard.
-  - Subtitle language detection (stopwords + alphabet analysis), a 6-language interface, light/dark theme and an admin panel.
-  - Deployed on Railway.
+**Yapay Zekâ Destekli Yazılım Geliştirici** | İzmir | İzmir, İstanbul ya da uzaktan çalışmaya açığım.
 
-- 💻 **[Computer Sales System: Backend API](https://github.com/yakupceri/computer-sales-system-spring-boot)** (Java / Spring Boot)
-  - A RESTful backend service built with Spring Boot that manages computer sales, with a small storefront and an admin panel on top.
-  - Dynamic filtering with JPA Specification: one endpoint turns a JSON filter into SQL, with joins, AND/OR, paging and sorting across 10 resources.
-  - CRUD with request DTOs, validation and meaningful HTTP codes (201, 204, 400, 404, 409).
-  - Transactional order creation: stock check, stock deduction and totals in one transaction, rolled back on insufficient stock, with row locks (`PESSIMISTIC_WRITE`) against overselling.
-  - Tests with JUnit and MockMvc on H2, run on every push with GitHub Actions. A one-command H2 demo mode with sample data.
+Claude Code ile canlıya çıkmış ürünler geliştiriyorum. Kodu Claude Code yazıyor; ürünü ben tasarlıyor, işi özel alt ajanlara ve skill'lere bölüyor, çıktıyı test ve denetçi ajanlarla doğrulatıp yayına alıyorum. Sorunları kodu satır satır okuyarak değil, o iş için kurduğum ajan ve skill'lerle buldurup çözdürüyorum; gerekirse koda iniyorum. Temelim elle yazdığım Java/Spring Boot ve SQL projeleri. Ürünlerimde Python, FastAPI, PostgreSQL ve Claude API kullanıyorum.
 
-- 🗄️ **[Computer Store: Database Design](https://github.com/yakupceri/computer-store-sqlserver-db)**
-  - A relational database for sales processes on SQL Server, designed to Third Normal Form (3NF).
-  - Data integrity with PRIMARY KEY, FOREIGN KEY, UNIQUE and CHECK constraints.
-  - Transactions (ACID), TRIGGER, FUNCTION and VIEW-based reporting.
+- **Çiftlik Cepte** ([ciftlikcepte.com](https://ciftlikcepte.com)): süt çiftlikleri için telefondan kullanılan yönetim sistemi, 8 aktif kullanıcısı var. Sürü, süt, gebelik, buzağı, yem ve rasyon, gider ve ciro takibi tek panelde. Claude API ile çalışan sohbet asistanı çiftçinin cümlesini kayda çevirir, kullanıcı onaylamadan hiçbir şey yazmaz. 14 özel alt ajan, projeye özel 13 skill, 2.000'i aşkın otomatik test durumu. Kodu gizli depoda olduğu için burada yalnız ürünü anlatıyorum.
+- **CineVocab** ([kod](https://github.com/yakupceri/cinevocab-app)): Prime Video, YouTube ve Udemy altyazılarını kelime kelime çeviren Chrome eklentisi ve web uygulaması. Chrome Web Store'da yayında. 32 tablo, 135 HTTP uç noktası, WebSocket ile canlı düello odaları. Claude Code ile geliştirildi.
+- **Computer Sales System** ([kod](https://github.com/yakupceri/computer-sales-system-spring-boot)): Spring Boot REST API, kodunu kendim yazdım. JPA Specification ile dinamik filtreleme, satır kilidiyle stok düşen sipariş akışı, GitHub Actions'ta 28 JUnit/MockMvc testi.
 
----
+Eğitim: İzmir Ekonomi Üniversitesi, Bilgisayar Programcılığı (Önlisans), 2023 - 2025. Staj: Onur Enerji (Backend, 2025), Eldor Corporation (BT, 2025).
 
-### 🎓 Education & certificates
-
-- **İzmir University of Economics** — Computer Programming *(Associate degree)* `(2023 - 2025)`
-- **Certificates & events:**
-  - Gameathon 4.0, IEU Vocational School — Mentor (2024)
-  - Introduction to Cybersecurity — CISCO (2023)
-
----
-
-### 📈 GitHub stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yakupceri&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&v=2" height="145" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yakupceri&layout=compact&theme=tokyonight&v=2" height="145" alt="Top Langs" />
-</div>
-
----
-
-### 📫 Contact
-
-- **LinkedIn:** [linkedin.com/in/yakupceri](https://www.linkedin.com/in/yakupceri/)
-- **Email:** [yakupceri24@gmail.com](mailto:yakupceri24@gmail.com)
-- **Location:** İzmir, Türkiye
+İletişim: [LinkedIn](https://www.linkedin.com/in/yakupceri/)
