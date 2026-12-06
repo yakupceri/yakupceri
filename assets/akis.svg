@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 20 1200 210" role="img" aria-label="How I build: Idea, Design, Split into agents, Claude Code writes, Verify with tests and reviewer agents, Ship. If verification finds an issue, work goes back to the agents.">
+  <defs>
+    <linearGradient id="z" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1A17"/>
+      <stop offset="1" stop-color="#0F3B33"/>
+    </linearGradient>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="230" rx="18" fill="url(#z)"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- kutular: x merkezleri 110, 300, 490, 680, 870, 1070 -->
+    <g fill="#12302A" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.5">
+      <rect x="40" y="62" width="140" height="78" rx="14"/>
+      <rect x="225" y="62" width="150" height="78" rx="14"/>
+      <rect x="415" y="62" width="150" height="78" rx="14"/>
+      <rect x="605" y="62" width="150" height="78" rx="14" fill="#14B8A6" fill-opacity="0.22" stroke-opacity="0.9"/>
+      <rect x="795" y="62" width="150" height="78" rx="14"/>
+      <rect x="985" y="62" width="170" height="78" rx="14"/>
+    </g>
+    <g fill="#F0FDFA" font-size="19" font-weight="700">
+      <text x="110" y="96">Idea</text>
+      <text x="300" y="96">Design</text>
+      <text x="490" y="96">Split</text>
+      <text x="680" y="96">Claude Code</text>
+      <text x="870" y="96">Verify</text>
+      <text x="1070" y="96">Ship</text>
+    </g>
+    <g fill="#99C9BF" font-size="13">
+      <text x="110" y="121">what and why</text>
+      <text x="300" y="121">rules in CLAUDE.md</text>
+      <text x="490" y="121">sub-agents + skills</text>
+      <text x="680" y="121">writes the code</text>
+      <text x="870" y="121">tests + reviewers</text>
+      <text x="1070" y="121">live product</text>
+    </g>
+    <g stroke="#2DD4BF" stroke-width="2" marker-end="url(#ok)">
+      <line x1="182" y1="101" x2="221" y2="101"/>
+      <line x1="377" y1="101" x2="411" y2="101"/>
+      <line x1="567" y1="101" x2="601" y2="101"/>
+      <line x1="757" y1="101" x2="791" y2="101"/>
+      <line x1="947" y1="101" x2="981" y2="101"/>
+    </g>
+    <path d="M870 142 C870 192, 490 192, 490 146" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ok)"/>
+    <text x="680" y="200" fill="#FBBF24" font-size="13" font-weight="600">issue found → back to the agents</text>
+  </g>
+</svg>

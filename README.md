@@ -43,15 +43,7 @@ I build live products with **Claude Code**. Claude Code writes the code; I desig
 
 ## 🤖 How I build with AI
 
-```mermaid
-flowchart LR
-    A["💡 Idea"] --> B["📐 Design<br/>rules in CLAUDE.md"]
-    B --> C["🧩 Split<br/>sub-agents + skills"]
-    C --> D["⚙️ Claude Code<br/>writes the code"]
-    D --> E["🔍 Verify<br/>tests + reviewer agents"]
-    E -->|issue found| C
-    E --> F["🚀 Ship<br/>Railway · Cloudflare · Chrome Web Store"]
-```
+<img src="./assets/akis.svg" alt="How I build: Idea → Design → Split into sub-agents and skills → Claude Code writes the code → Verify with tests and reviewer agents → Ship" width="100%">
 
 - **Design:** I decide what the product does and write the project rules every agent follows.
 - **Split:** each job gets its own agent: design, security review, database changes, calculation checks, release checks.
@@ -74,12 +66,12 @@ flowchart LR
 
 ## 📍 Background
 
-| | | |
-|---|---|---|
-| **Çiftlik Cepte** | Founder and Product Developer | Nov 2026 – now |
-| **Onur Enerji** | Backend Developer (Intern) · Spring Boot, JPA Specification | Jul – Aug 2025 |
-| **Eldor Corporation** | IT Staff (Intern) · SQL, network devices | Jan – Feb 2025 |
-| **İzmir University of Economics** | Computer Programming (Associate Degree) | 2023 – 2025 |
+<table>
+  <tr><td><b>Çiftlik Cepte</b></td><td>Founder and Product Developer</td><td>Nov 2026 – now</td></tr>
+  <tr><td><b>Onur Enerji</b></td><td>Backend Developer (Intern) · Spring Boot, JPA Specification</td><td>Jul – Aug 2025</td></tr>
+  <tr><td><b>Eldor Corporation</b></td><td>IT Staff (Intern) · SQL, network devices</td><td>Jan – Feb 2025</td></tr>
+  <tr><td><b>İzmir University of Economics</b></td><td>Computer Programming (Associate Degree)</td><td>2023 – 2025</td></tr>
+</table>
 
 ---
 
